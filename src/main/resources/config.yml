@@ -1,0 +1,17 @@
+# Kasa ayarlari /kasagui ile oyun icinden yapilir (crates.yml).
+prefix: "<gradient:#b388ff:#ff4081><bold>Kasa</bold></gradient> <dark_gray>» "
+
+# /kasa menusunden de kasa acilabilsin mi (false: sadece yerdeki kasadan)
+menuden-ac: true
+
+# Kipirdamayan oyuncunun suresi sayilmaz (0 = hep sayilir)
+afk-dakika: 5
+
+mesajlar:
+  gunluk-hazir: "<yellow>Gunluk odulun hazir! <click:run_command:'/gunlukodul'><hover:show_text:'Tikla'><green><bold>/gunlukodul</bold></green></hover></click> <yellow>yazarak anahtarini al."
+  gunluk-alindi: "<green>Gunluk anahtarin verildi: <white><kasa></white> x<adet>"
+  gunluk-bekle: "<red>Bugunku odulunu aldin. Yenilenmesine <s> saat <d> dakika var."
+  sadik: "<gold><bold>Sadiksin!</bold></gold> <yellow>Sunucuda gecirdigin sure icin <white><kasa></white> anahtari kazandin. Kasa alanina gidip acabilirsin!"
+  anahtar-geldi: "<green><white><kasa></white> anahtari aldin: x<adet>"
+  anahtar-yok: "<red>Bu kasa icin anahtarin yok."
+  duyuru: "<gold><oyuncu></gold> <yellow><kasa></yellow><gray> kasasindan <white><odul></white> cikardi!"

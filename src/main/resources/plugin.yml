@@ -1,0 +1,16 @@
+name: ZenciiKasa
+version: '1.0.0'
+main: app.zencii.kasa.KasaPlugin
+api-version: '1.21'
+description: Sanal anahtarli, hologramli kasa plugini
+website: https://zencii.vercel.app
+softdepend: [Vault, LuckPerms, ZenciiEssentials, Essentials]
+
+commands:
+  kasa: {aliases: [kasalar, crate], description: Kasalar}
+  kasagui: {aliases: [kasaadmin], permission: zencii.kasa.admin}
+  gunlukodul: {aliases: [gunluk, daily], permission: zencii.kasa.use}
+
+permissions:
+  zencii.kasa.use: {default: true}
+  zencii.kasa.admin: {default: op}
